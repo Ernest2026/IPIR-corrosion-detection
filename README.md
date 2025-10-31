@@ -2,6 +2,11 @@
 
 This project is an **AI-powered pipe inspection robot** designed to detect **corrosion** inside 200–300 mm steel pipes.
 The robot integrates **Arduino Uno**, **Raspberry Pi**, and **Python-based control interface** for live monitoring and remote control through a **shared Wi-Fi network**.
+![model](https://github.com/user-attachments/assets/64ff6845-7dab-4e06-9385-8d86ccf0825a)
+
+
+https://github.com/user-attachments/assets/4188e783-d1f6-4459-a18f-ed718082386e
+
 
 ---
 
